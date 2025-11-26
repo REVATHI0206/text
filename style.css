@@ -1,0 +1,67 @@
+h1{
+    color: chocolate;
+}
+p{
+    color: rgb(229, 13, 193);
+}
+.content{
+    text-align: right;
+    color: rgb(200, 10, 10);
+}
+.hello{
+    text-align: left;
+    color: darkgreen;
+}
+.object{
+    text-align: center;
+    color: darkturquoise;
+}
+.apps{
+    text-align: justify;
+    color: black;
+}
+.p1{
+    text-decoration: overline;
+    text-decoration-color: black;
+    text-decoration-style: dashed;
+    text-decoration-thickness: 7px;
+}
+.p2{
+    text-decoration: line-through;
+    text-decoration-color: deeppink;
+    text-decoration-style: wavy;
+}
+.p3{
+    text-decoration: underline;
+    text-decoration-color: peru;
+    text-decoration-style: double;
+}
+.p4{
+    text-decoration: overline underline;
+    text-decoration-color: dimgray;
+    text-decoration-style:solid ;
+}
+.p5{
+    text-transform: lowercase;
+}
+.p6{
+    text-transform: uppercase;
+}
+.p7{
+    text-transform: capitalize;
+}
+.p8{
+    line-height: 0.7;
+}
+.p9{
+    word-spacing: 40px;
+}
+.p10{
+    letter-spacing: 10px;
+
+}
+h2{
+    color: green;
+    text-shadow: 5px 4px 7px rgb(9, 209, 231);
+    font-size: 30px;
+}
